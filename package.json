@@ -1,0 +1,21 @@
+{
+  "name": "video-thumbnail-urls",
+  "version": "1.0.0",
+  "description": "Get YouTube, Shorts and Vimeo thumbnail image URLs (all sizes) from a video link. No dependencies.",
+  "type": "module",
+  "main": "thumbnails.js",
+  "keywords": [
+    "youtube",
+    "thumbnail",
+    "youtube-thumbnail",
+    "vimeo",
+    "shorts",
+    "maxresdefault"
+  ],
+  "homepage": "https://anyvideodownloaders.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/startmyseobusiness-gif/video-thumbnail-urls.git"
+  },
+  "license": "MIT"
+}
